@@ -40,21 +40,21 @@ from pathlib import Path
 
 # ---- Input files (paths on your computer) ------------------------------------
 #   Every input is checked in STEP 1; a wrong path stops the run with a clear message.
-BOUNDARY_FILE = Path(r"E:\Arc GIS\ArcMAP\Input\nepal")                 # .shp, or a folder holding exactly one .shp
-BIOCLIM_FOLDER = Path(r"E:\world clim\wc2.1_30s_bio")                  # wc2.1_30s_bio_1.tif ... bio_19.tif (global files are fine)
-DEM_FILE = Path(r"E:\Arc GIS\Q GIS\Input\Nepal_Copernicus_DEM_30m.tif")
-LANDCOVER_FILES = Path(r"E:\Arc GIS\ArcMAP\Input\LULC FILES\LULC_2023\LULC\Landcover2023final1.tif")
+BOUNDARY_FILE = Path(r"______________________")                 # .shp, or a folder holding exactly one .shp
+BIOCLIM_FOLDER = Path(r"_____________________")                  # wc2.1_30s_bio_1.tif ... bio_19.tif (global files are fine)
+DEM_FILE = Path(r"___________________________")
+LANDCOVER_FILES = Path(r"____________________")
                                                                         # one .tif, or a folder of tiles
-ROADS_FILE = Path(r"E:\Nature\osgeonepal_npl_roads_osm_shp\roads_lines.shp")
+ROADS_FILE = Path(r"_________________________")
 SETTLEMENTS_FILES = [                                                   # HOT 'Populated Places' export (unzipped)
-    Path(r"E:\Nature\hotosm_npl_populated_places_osm_shp\populated_places_points.shp"),
-    Path(r"E:\Nature\hotosm_npl_populated_places_osm_shp\populated_places_polygons.shp"),
+    Path(r"___________________________________"),
+    Path(r"___________________________________"),
 ]
-POPULATION_FILE = Path(r"E:\Nature\population density\npl_pd_2010_1km.tif")
+POPULATION_FILE = Path(r"_______________________________.tif")
                     # 2010 is used: the 2015 and 2020 files sum to far more people than the censuses
-FIRE_FOLDER = Path(r"E:\Nature\Fire_Susceptibility\fire_points_csv\for_fire_susceptibility_ml")
+FIRE_FOLDER = Path(r"__________________________________________")
                     # = the folder written by prepare_fire_points_csv.py (only that one CSV inside)
-OUTPUT_DIR = Path(r"E:\Nature\Fire_Susceptibility\output")              # all results are written here
+OUTPUT_DIR = Path(r"___________________________________________")              # all results are written here
 
 # ---- 0.1 Analysis grid ------------------------------------------------------
 CELL_SIZE_M = 1000       # modelling cell size in metres (1 km = nominal MODIS fire pixel at nadir)
